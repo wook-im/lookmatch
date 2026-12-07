@@ -1,5 +1,5 @@
 // Look Match offline cache: the app shell is cached on install; fonts are cached the first time they load.
-const CACHE = 'lookmatch-ca7206cf';
+const CACHE = 'lookmatch-7690f28a';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
